@@ -12,4 +12,5 @@ POSITION | GLOBAL_POSITION_INT (msg #33)
 EXTRA1 |ATTITUDE (msg #30) and SIMSTATE (SITL only)(msg #90?)
 EXTRA2 |VFR_HUD (msg #74)
 EXTRA3 |AHRS (msg #?), HWSTATUS (msg #?), and SYSTEM_TIME (msg #2)
-
+PARAMS |PARAM_VALUE (msg #22)
+ADSB (Plane only) |ADSB_VEHICLE? (msg #246?)
