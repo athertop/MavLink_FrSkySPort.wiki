@@ -1,0 +1,12 @@
+Following derived from both https://pixhawk.ethz.ch/mavlink/#ENUM_MAV_DATA_STREAM and http://ardupilot.org/copter/docs/parameters.html#sr0-extra1-extra-data-type-1-stream-rate-to-ground-station :
+
+Stream | Messages contained within
+-------|--------------------------
+RAW_SENSORS |IMU_RAW, GPS_RAW, GPS_STATUS
+EXTENDED_STATUS |GPS_STATUS, CONTROL_STATUS, AUX_STATUS
+RC_CHANNELS |RC_CHANNELS_SCALED, RC_CHANNELS_RAW, SERVO_OUTPUT_RAW
+RAW_CONTROLLER |ATTITUDE_CONTROLLER_OUTPUT, POSITION_CONTROLLER_OUTPUT, NAV_CONTROLLER_OUTPUT.
+POSITION |LOCAL_POSITION, GLOBAL_POSITION/GLOBAL_POSITION_INT
+EXTRA1 |ATTITUDE and SIMSTATE (SITL only)
+EXTRA2 |VFR_HUD
+EXTRA3 |AHRS, HWSTATUS, and SYSTEM_TIME
