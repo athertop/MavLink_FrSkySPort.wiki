@@ -3,30 +3,32 @@
 ##Introduction
 This project, put simply allows the telemetry information provided by an Ardupilot flight controller to be displayed on the screen of a FrSky Taranis radio transmitter, producing a screen which looks like this:
 
-![](https://raw.githubusercontent.com/Clooney82/MavLink_FrSkySPort/s-c-l-v-rc-opentx2.1/images/v2telem-main.jpg)
+![](https://raw.githubusercontent.com/athertop/MavLink_FrSkySPort/Mav_Sport2.1-2.2-master/images/v2telem-main.jpg)
 
 ## Project History
 
 This project started life back in January 2014, the original idea thought up by Rolf Blomgren, and discussed in the following forum thread: http://diydrones.com/forum/topics/amp-to-frsky-x8r-sport-converter
-The project found its way onto github (based on the original 1.3 version of the above repo) and has been forked several times since, each time advancing and improving what it provides in terms of features and abilities.
+The project found its way onto github (based on the original 1.3 version of the above repo) in October of that year and has been forked several times since, each time advancing and improving what it provides in terms of features and abilities.
 
-This particular fork was started when a few developers who each had their own fork running independently, decided to come together to consolidate their efforts, and it is a testament to what can be achieved when we work together rather than apart. We are always interested in hearing from new developers who might be interested in getting involved in the project, so please don't be shy.
+In 2015 a new fork known as "[Clooney82](https://github.com/Clooney82/MavLink_FrSkySPort)" was started when several developers (who each had their own independent fork of the original project) came together to consolidate their efforts, and the project was further developed for Open Tx 2.1. This gave the project a new lease of life and it became quite popular among Ardupilot-FrSky RC community.
+
+In 2016 the project seemed to go very quiet and in an effort to further maintain the code, hobbyist Paul A (athertop) joined the Clooney82 collaboration and continued with support and minor development efforts.
+
+2017 - Development for this project has now moved to a new repository with the release of the latest v2.0 of the code. All prior versions will remain in the Clooney82 repo, but moving forward (from v2.0 onwards), this (athertop) repo will be given the main project focus.
+
+We are always interested in hearing from new developers who might be interested in getting involved in the project, so please don't be shy.
 
 ##Currently available branches
-[s-c-l-v-rc-opentx2.1](../tree/s-c-l-v-rc-opentx2.1) - 
-* Current version for openTX 2.1.7 or newer (earlier 2.1 versions not supported). Recent changes to the LUA pages to make this OpenTx 2.2-rc8 compatible also.
-* Supports both Copter and Plane versions of Ardupilot (not tested with versions <3.21).
+[Mav_Sport2.1-2.2-master](../tree/Mav_Sport2.1-2.2-master) - 
+* Current release version for openTX 2.1.7 or newer (earlier 2.1 versions not supported). Recent changes to the LUA pages to make this OpenTx 2.2-rc8 compatible also.
+* Supports both Copter and Plane versions of Ardupilot (not tested with AP versions <3.21).
 * Works with both APM and Pixhawk based flight controllers. 
 * This branch provides two telemetry screens and several mixer scripts for configuration.
 
-[s-v-l-v-rc](../tree/s-c-l-v-rc) -
-* This is the legacy version supporting OpenTx 2.0.x
-* Supports Copter version of Ardupilot only (not tested with AP versions >3.21)
-* The telemetry screen provided in this branch looks like this:
-  ![](https://raw.githubusercontent.com/Clooney82/MavLink_FrSkySPort/s-c-l-v-rc-opentx2.1/images/Telemetryscreen%2001.jpg)
+[Mav_Sport2.1-2.2-dev](../tree/Mav_Sport2.1-2.2-dev) - 
+* Current dev branch - the content in this branch may not be stable so proceed with care.
 
-[led-control](../tree/led-control) - 
-* same as s-v-l-v-rc but with an led-control AddOn
+## Older branches
+Branches of this project prior up to v1.8 are contained in the old repository:
+[https://github.com/Clooney82/MavLink_FrSkySPort](https://github.com/Clooney82/MavLink_FrSkySPort)
 
-[s-c-l-v-rc-opentx2.1-next](../tree/s-c-l-v-rc-opentx2.1-next) -
-* Development Tree (no support available, and several commits behind the main 2.1 version)
