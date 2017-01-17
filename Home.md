@@ -11,11 +11,11 @@ This project started life back in January 2014, the original idea thought up by 
 
 The project found its way onto github (based on the original 1.3 version of the above repo) in October of 2014 and has been forked several times since, each time advancing and improving on what it initially provided in terms of features and abilities. This is the beauty of open source.
 
-In 2015 a new fork known as "[Clooney82](https://github.com/Clooney82/MavLink_FrSkySPort)" was started when several developers (who each had their own independent fork of the original project) came together to consolidate their efforts, and the project was further developed for Open Tx 2.1. This gave the project a new lease of life and it became quite popular among Ardupilot-FrSky RC community.
+In 2015 a new fork known as "[Clooney82](https://github.com/Clooney82/MavLink_FrSkySPort)" was started when several developers (who each had their own independent fork of the original project) came together to consolidate their efforts, and the project was further developed for Open Tx 2.1. This gave the project a new lease of life and it became quite popular amongst the Ardupilot-FrSky RC community.
 
 In 2016 the project seemed to go very quiet and in an effort to further maintain the code, hobbyist Paul A (athertop) joined the Clooney82 collaboration and continued with support and minor development efforts.
 
-2017 - Development for this project has now moved to a new repository with the release of the latest v2.0 of the code. All prior versions will remain in the Clooney82 repo, but moving forward (from v2.0 onwards), this (athertop) repo will be given the main project focus.
+2017 now sees the project taking a further step with the v2.0 code now hosted on this (athertop) repository. All prior versions will remain in the Clooney82 repo, but moving forward from v2.0, this (athertop) repo will be given the main project focus.
 
 We are always interested in hearing from new developers who might be interested in getting involved in the project, so please don't be shy.
 
