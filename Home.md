@@ -7,8 +7,9 @@ This project, put simply allows the telemetry information provided by an Ardupil
 
 ## Project History
 
-This project started life back in January 2014, the original idea thought up by Rolf Blomgren, and discussed in the following forum thread: http://diydrones.com/forum/topics/amp-to-frsky-x8r-sport-converter
-The project found its way onto github (based on the original 1.3 version of the above repo) in October of that year and has been forked several times since, each time advancing and improving what it provides in terms of features and abilities.
+This project started life back in January 2014, the original idea thought up by Rolf Blomgren, and discussed in the following forum thread: http://diydrones.com/forum/topics/amp-to-frsky-x8r-sport-converter (there is still ongoing discussion in this thread for anyone wanting to take part).
+
+The project found its way onto github (based on the original 1.3 version of the above repo) in October of 2014 and has been forked several times since, each time advancing and improving on what it initially provided in terms of features and abilities. This is the beauty of open source.
 
 In 2015 a new fork known as "[Clooney82](https://github.com/Clooney82/MavLink_FrSkySPort)" was started when several developers (who each had their own independent fork of the original project) came together to consolidate their efforts, and the project was further developed for Open Tx 2.1. This gave the project a new lease of life and it became quite popular among Ardupilot-FrSky RC community.
 
