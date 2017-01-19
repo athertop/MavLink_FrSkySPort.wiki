@@ -30,7 +30,7 @@ We are always interested in hearing from new developers who might be interested 
 * Current dev branch - the content in this branch may not be stable so proceed with care.
 
 ## Older branches
-Branches for older revisions of this project (v1.8 and older), plus an OpenTx v2.0 compatible branch are contained in the old repository:
+Branches for older revisions of this project (v1.8 and older) are contained in the old repository:
 [https://github.com/Clooney82/MavLink_FrSkySPort](https://github.com/Clooney82/MavLink_FrSkySPort)
 
 The old repository also contains a branch for installation with OpenTx 2.0
