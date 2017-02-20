@@ -34,8 +34,9 @@ A line starting with '//' is considered a comment line as is one starting with t
 Some examples:
 
 > ;flapfll;flaps, full;Klappen ausgefahren
-with LANG="en" specified in the script, this will place a file called flapfll.wav in the root folder /SOUNDS/en/ (as no folder is specified as the first argument. The voice file will play out the phrase "flaps, full" in english language, and in the voice specified in the script by the line VOICE="voice_name" - it is suggested for the English language one of the English accent voices is chosen (the project provides voices in English American voices 'Ava' and 'Samantha').
+
+* with **LANG="en"** specified in the script, this will place a file called **flapfll.wav** in the root folder **/SOUNDS/en/** (as no folder is specified as the first argument). The voice file will play out the phrase **"flaps, full"** in the **english **language, and in the voice specified in the script by the line **VOICE="voice_name"** - it is suggested for the English language one of the English accent voices is chosen (the project provides voices in English American voices 'Ava' and 'Samantha').
 
 
-with LANG="de" specified in the script, this will place a file called flapfll.wav in the root folder /SOUNDS/de/ (as no folder is specified as the first argument. The voice file will play out the phrase "Klappen ausgefahren" in German language, and in the voice specified in the script by the line VOICE="voice_name" - it is suggested for the German language one of the German accent voices is chosen.
+* with **LANG="de"** specified in the script, this will place a file called **flapfll.wav** in the root folder **/SOUNDS/de/** (as no folder is specified as the first argument). The voice file will play out the phrase **"Klappen ausgefahren"** in the **German** language, and in the voice specified in the script by the line **VOICE="voice_name"** - it is suggested for the German language one of the German accent voices is chosen (such as 'Anna').
 
