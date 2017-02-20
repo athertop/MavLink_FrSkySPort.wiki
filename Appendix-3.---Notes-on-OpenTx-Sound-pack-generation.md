@@ -19,7 +19,7 @@ The CSV file  required by the opentx_soundfile_generator.sh script, is actually 
 
 &nbsp;&nbsp;&nbsp;&nbsp;path;filename;EN_phrase;DE_phrase;PT_phrase
 
-**path** - this relates to the path name under the /SOUNDS/[lang]/ folder, so for SYSTEM located voice files, this will be SYSTEM, and for voice files located directly under /SOUNDS/[lang]/ this will be blank.
+**path** - this relates to the path name under the /SOUNDS/[language]/ folder, so for SYSTEM located voice files, this will be SYSTEM, and for voice files located directly under /SOUNDS/[language]/ this will be blank.
 
 **filename** - this is the filename which will be generated - this should not include the .wav extension as the script will assume this - so filename only here.
 
