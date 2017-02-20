@@ -31,7 +31,7 @@ The CSV file  required by the opentx_soundfile_generator.sh script, is actually 
 
 A line starting with '//' is considered a comment line as is one starting with the word 'Path'.
 
-Some examples:
+Some example lines from the csv file:
 
 > ;flapfll;flaps, full;Klappen ausgefahren
 
