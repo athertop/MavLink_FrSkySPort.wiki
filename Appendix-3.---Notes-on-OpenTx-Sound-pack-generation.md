@@ -19,7 +19,7 @@ The CSV file  required by the opentx_soundfile_generator.sh script, is actually 
 
 &nbsp;&nbsp;&nbsp;&nbsp;path;filename;EN_phrase;DE_phrase;PT_phrase
 
-**path** - this relates to the path name under the /SOUNDS/<lang>/ folder, so for SYSTEM located voice files, this will be SYSTEM, and for voice files located directly under /SOUNDS/<lang>/ this will be blank.
+**path** - this relates to the path name under the /SOUNDS/[lang]/ folder, so for SYSTEM located voice files, this will be SYSTEM, and for voice files located directly under /SOUNDS/[lang]/ this will be blank.
 
 **filename** - this is the filename which will be generated - this should not include the .wav extension as the script will assume this - so filename only here.
 
@@ -30,3 +30,12 @@ The CSV file  required by the opentx_soundfile_generator.sh script, is actually 
 **PT_phrase_to_be_generated** - This is the phrase which will be used by the script if within the script you have chosen the Portugese language - by setting LANG="pt" in the script.
 
 A line starting with '//' is considered a comment line as is one starting with the word 'Path'.
+
+Some examples:
+
+> ;flapfll;flaps, full;Klappen ausgefahren
+with LANG="en" specified in the script, this will place a file called flapfll.wav in the root folder /SOUNDS/en/ (as no folder is specified as the first argument. The voice file will play out the phrase "flaps, full" in english language, and in the voice specified in the script by the line VOICE="voice_name" - it is suggested for the English language one of the English accent voices is chosen (the project provides voices in English American voices 'Ava' and 'Samantha').
+
+
+with LANG="de" specified in the script, this will place a file called flapfll.wav in the root folder /SOUNDS/de/ (as no folder is specified as the first argument. The voice file will play out the phrase "Klappen ausgefahren" in German language, and in the voice specified in the script by the line VOICE="voice_name" - it is suggested for the German language one of the German accent voices is chosen.
+
