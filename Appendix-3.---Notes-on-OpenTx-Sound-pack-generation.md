@@ -17,7 +17,7 @@ These downloaded files need to be manipulated in a text editor to fit the layout
 ## Script csv file requirements
 The CSV file  required by the opentx_soundfile_generator.sh script, is actually a semi-colon (rather than comma) seperated variable file, containing one line per voice-file/phrase in the format:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;path;filename;EN_phrase_to_be_generated;DE_phrase_to_be_generated;PT_phrase_to_be_generated
+&nbsp;&nbsp;&nbsp;&nbsp;path;filename;EN_phrase_to_be_generated;DE_phrase_to_be_generated;PT_phrase_to_be_generated
 
 **path** - this relates to the path name under the /SOUNDS/<lang>/ folder, so for SYSTEM located voice files, this will be SYSTEM, and for voice files located directly under /SOUNDS/<lang>/ this will be blank.
 
