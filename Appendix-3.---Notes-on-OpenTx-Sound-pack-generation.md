@@ -1,10 +1,21 @@
-The project includes a scrip (opentx_soundfile_generator.sh) located in the repo path /Support_scripts/soundgen which can be used on an Apple Mac to generate custom OpenTx sound packs. To use the script, we first require a data (csv) file containing the details of filenames and the text which will be used for each sound file to be generated.
+The OpenTx firmware provides voice output/alerts on the Taranis radio, but in order for this to work, we must first install an OpenTx sound pack onto the Taranis SD card into the /VOICES/<language>/ folder. A sound pack is basically a collection of many different wav files. Those which reside directly in the root of /VOICES/<language>/ folder are custom files, and one way of using these is to manually configure custom functions for a model to play these files when a certain condition is met. In addition to these custom files, the sound pack also includes SYSTEM sounds (located under /VOICES/<lang>/SYSTEM) which are automatically used by various functions programmed within OpenTx.
 
-This csv file can be created by initially downloading the OpenTx provided sound pack CSV file - one is provided for each language in the downloads section of the OpenTx website. For example, browsing to the download section here: http://voices-21.open-tx.org/opentx-taranisplus/en allows the download of a csv file called english-taranis.csv
+In amny cases though we may want to create our own custom sounds for use in our own model configuration - for example where the standard sound pack does not offer the correct voice phrases we want to assign, or where the voice used in a soundpack does not meet our personal preference or language requirement.
 
-For OpenTx 2.2, the csv file is most often located  
+The project includes a scrip (opentx_soundfile_generator.sh) located in the repo path /Support_scripts/soundgen which can be used on an Apple Mac to generate custom OpenTx sound packs in numerous languages. To use the script, we first require a data (csv) file containing the details of filenames and the phrases which will be spoken by each voice file generated.
 
-The CSV file, is actually a semi-colon (rather than comma) seperated variable file containing one line per voice file in the format:
+By far, the easiest way to create the csv file, is to initially download a compatible sound pack CSV file from the OpenTx website - one is provided for each language/radio/Firmware combination in the downloads section of the OpenTx website. 
+
+For example:
+
+* For OpenTx 2.1, browsing to the download section here: http://voices-21.open-tx.org/opentx-taranisplus/en allows the download of a csv file called english-taranis.csv
+
+* For OpenTx 2.2, the csv file is most often located within the SYSTEM folder within the downloaded zip file.
+
+These downloaded files need to be manipulated in a text editor to fit the layout requirements of this script, for which details follow.
+
+## Script csv file requirements
+The CSV file  required by the opentx_soundfile_generator.sh script, is actually a semi-colon (rather than comma) seperated variable file, containing one line per voice-file/phrase in the format:
 
 path;filename;EN_phrase_to_be_generated;DE_phrase_to_be_generated;PT_phrase_to_be_generated
 
@@ -17,3 +28,5 @@ path;filename;EN_phrase_to_be_generated;DE_phrase_to_be_generated;PT_phrase_to_b
 **DE_phrase_to_be_generated** - This is the phrase which will be used by the script if within the script you have chosen the German language - by setting LANG="de" in the script.
 
 **PT_phrase_to_be_generated** - This is the phrase which will be used by the script if within the script you have chosen the Portugese language - by setting LANG="pt" in the script.
+
+A line starting with '//' is considered a comment line as is one starting with the word 'Path'.
