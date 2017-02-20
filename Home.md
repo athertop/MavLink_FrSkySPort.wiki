@@ -21,10 +21,10 @@ We are always interested in hearing from new developers who might be interested 
 
 ##Currently available branches
 [Mav_Sport2.1-2.2-master](../tree/Mav_Sport2.1-2.2-master) - 
-* Current release version for openTX 2.1.7 or newer (earlier 2.1 versions not supported). Recent changes to the LUA pages to make this OpenTx 2.2-rc8 compatible also.
+* Current release version for openTX 2.1.7 or newer (earlier 2.1 versions not supported). Recent changes to the LUA pages to make this OpenTx 2.2-rc10 compatible also.
 * Supports both Copter and Plane versions of Ardupilot (not tested with AP versions <3.21).
 * Works with both APM and Pixhawk based flight controllers. 
-* This branch provides two telemetry screens and several mixer scripts for configuration.
+* This branch provides two telemetry scripts and two (optional) mixer scripts providing additional features.
 
 [Mav_Sport2.1-2.2-dev](../tree/Mav_Sport2.1-2.2-dev) - 
 * Current dev branch - the content in this branch may not be stable so proceed with care.
