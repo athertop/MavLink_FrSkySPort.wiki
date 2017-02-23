@@ -1,0 +1,4 @@
+A few suggested features in the pipeline:
+* Channel high on arming (being tested) - allows selection of a channel on config page (ch9-ch14) which will be put to +100 (2000uS) when Ardupilot is armed. Setting the channel value to 8 will disable the feature entirely. This allows the connection of LED lights such as the strobeon which can be turned on with PWM input.
+* Addition of VFAS2 sensor - allowing users of Pixhawk 2.1 to monitor dual battery sensors - this will use sensor instance 15 if enabled (so can't be used in conjunction with any other device using this instance number)
+* consolidation of voice messages to cover all ardupilot versions - at present there are two different voice packs and the teensy can only be configured to use one of them at any time, so aim to remove this limitation, and also include latest status messages. 
